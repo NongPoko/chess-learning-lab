@@ -1,0 +1,4 @@
+Stockfish.js 19.0.0, Stockfish 19 Lite WASM, multi-threaded (stockfish-19-lite) and single-threaded (stockfish-19-lite-single). Unmodified npm stockfish@19.0.0 binaries.
+Copyright Stockfish contributors, Nathan Rugg and contributors. GPL-3.0. See LICENSE.txt.
+Corresponding source and build instructions: https://github.com/nmrugg/stockfish.js/tree/v19.0.0
+Build: node build.js --lite -f (multi-threaded); node build.js --single-threaded --lite -f (single-threaded)

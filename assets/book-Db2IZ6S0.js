@@ -1,0 +1,1 @@
+import"./index-D_AdV43Y.js";import{n as e,t}from"./openings-CJ6Gj-o9.js";var n;function r(){if(!n){n=new Set;for(let r of e)for(let e of r.lines){let r=t(e).map(e=>e.san);for(let e=1;e<=r.length;e++)n.add(r.slice(0,e).join(` `))}}return n}var i=(e,t)=>e===`rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1`&&r().has(t.join(` `));export{i as isBookMove};
